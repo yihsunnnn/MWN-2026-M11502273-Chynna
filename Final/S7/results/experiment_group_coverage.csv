@@ -1,0 +1,97 @@
+group,model,horizon_min,completed_runs,unique_seeds,seed_exact
+A,Persistence,10,1,1,True
+A,Persistence,20,1,1,True
+A,Persistence,30,1,1,True
+A,Persistence,40,1,1,True
+A,LR,10,1,1,True
+A,LR,20,1,1,True
+A,LR,30,1,1,True
+A,LR,40,1,1,True
+A,PR,10,1,1,True
+A,PR,20,1,1,True
+A,PR,30,1,1,True
+A,PR,40,1,1,True
+A,LaR,10,1,1,True
+A,LaR,20,1,1,True
+A,LaR,30,1,1,True
+A,LaR,40,1,1,True
+A,RR,10,1,1,True
+A,RR,20,1,1,True
+A,RR,30,1,1,True
+A,RR,40,1,1,True
+A,DT,10,100,100,True
+A,DT,20,100,100,True
+A,DT,30,100,100,True
+A,DT,40,100,100,True
+A,RF,10,100,100,True
+A,RF,20,100,100,True
+A,RF,30,100,100,True
+A,RF,40,100,100,True
+A,XGB,10,100,100,True
+A,XGB,20,100,100,True
+A,XGB,30,100,100,True
+A,XGB,40,100,100,True
+A,LGBM,10,100,100,True
+A,LGBM,20,100,100,True
+A,LGBM,30,100,100,True
+A,LGBM,40,100,100,True
+A,Delta XGBoost,10,100,100,True
+A,Delta XGBoost,20,100,100,True
+A,Delta XGBoost,30,100,100,True
+A,Delta XGBoost,40,100,100,True
+A,CNN,10,100,100,True
+A,CNN,20,100,100,True
+A,CNN,30,100,100,True
+A,CNN,40,100,100,True
+A,RNN-LSTM,10,100,100,True
+A,RNN-LSTM,20,100,100,True
+A,RNN-LSTM,30,100,100,True
+A,RNN-LSTM,40,100,100,True
+B,Persistence,10,1,1,True
+B,Persistence,20,1,1,True
+B,Persistence,30,1,1,True
+B,Persistence,40,1,1,True
+B,LR,10,1,1,True
+B,LR,20,1,1,True
+B,LR,30,1,1,True
+B,LR,40,1,1,True
+B,PR,10,1,1,True
+B,PR,20,1,1,True
+B,PR,30,1,1,True
+B,PR,40,1,1,True
+B,LaR,10,1,1,True
+B,LaR,20,1,1,True
+B,LaR,30,1,1,True
+B,LaR,40,1,1,True
+B,RR,10,1,1,True
+B,RR,20,1,1,True
+B,RR,30,1,1,True
+B,RR,40,1,1,True
+B,DT,10,100,100,True
+B,DT,20,100,100,True
+B,DT,30,100,100,True
+B,DT,40,100,100,True
+B,RF,10,100,100,True
+B,RF,20,100,100,True
+B,RF,30,100,100,True
+B,RF,40,100,100,True
+B,XGB,10,100,100,True
+B,XGB,20,100,100,True
+B,XGB,30,100,100,True
+B,XGB,40,100,100,True
+B,LGBM,10,100,100,True
+B,LGBM,20,100,100,True
+B,LGBM,30,100,100,True
+B,LGBM,40,100,100,True
+B,Delta XGBoost,10,100,100,True
+B,Delta XGBoost,20,100,100,True
+B,Delta XGBoost,30,100,100,True
+B,Delta XGBoost,40,100,100,True
+B,CNN,10,100,100,True
+B,CNN,20,100,100,True
+B,CNN,30,100,100,True
+B,CNN,40,100,100,True
+B,RNN-LSTM,10,100,100,True
+B,RNN-LSTM,20,100,100,True
+B,RNN-LSTM,30,100,100,True
+B,RNN-LSTM,40,100,100,True

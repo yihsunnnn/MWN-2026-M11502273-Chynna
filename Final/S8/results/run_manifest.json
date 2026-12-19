@@ -1,0 +1,216 @@
+{
+  "fixed_parameters": {
+    "CNN/10": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "learning_rate": 0.001
+    },
+    "CNN/20": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "learning_rate": 0.001
+    },
+    "CNN/30": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "learning_rate": 0.001
+    },
+    "CNN/40": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "learning_rate": 0.001
+    },
+    "DT/10": {
+      "max_depth": 12,
+      "min_samples_leaf": 5
+    },
+    "DT/20": {
+      "max_depth": 12,
+      "min_samples_leaf": 5
+    },
+    "DT/30": {
+      "max_depth": 12,
+      "min_samples_leaf": 5
+    },
+    "DT/40": {
+      "max_depth": 12,
+      "min_samples_leaf": 5
+    },
+    "Delta XGBoost/10": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "Delta XGBoost/20": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "Delta XGBoost/30": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "Delta XGBoost/40": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "LGBM/10": {
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "num_leaves": 31
+    },
+    "LGBM/20": {
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "num_leaves": 31
+    },
+    "LGBM/30": {
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "num_leaves": 31
+    },
+    "LGBM/40": {
+      "learning_rate": 0.05,
+      "n_estimators": 200,
+      "num_leaves": 31
+    },
+    "LR/10": {
+      "fit_intercept": true
+    },
+    "LR/20": {
+      "fit_intercept": true
+    },
+    "LR/30": {
+      "fit_intercept": true
+    },
+    "LR/40": {
+      "fit_intercept": true
+    },
+    "LaR/10": {
+      "alpha": 0.01,
+      "max_iter": 5000,
+      "tol": 0.0001
+    },
+    "LaR/20": {
+      "alpha": 0.01,
+      "max_iter": 5000,
+      "tol": 0.0001
+    },
+    "LaR/30": {
+      "alpha": 0.01,
+      "max_iter": 5000,
+      "tol": 0.0001
+    },
+    "LaR/40": {
+      "alpha": 0.01,
+      "max_iter": 5000,
+      "tol": 0.0001
+    },
+    "PR/10": {
+      "degree": 2
+    },
+    "PR/20": {
+      "degree": 2
+    },
+    "PR/30": {
+      "degree": 2
+    },
+    "PR/40": {
+      "degree": 2
+    },
+    "RF/10": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "n_estimators": 50
+    },
+    "RF/20": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "n_estimators": 50
+    },
+    "RF/30": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "n_estimators": 50
+    },
+    "RF/40": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "n_estimators": 50
+    },
+    "RNN-LSTM/10": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "hidden": 32,
+      "learning_rate": 0.001
+    },
+    "RNN-LSTM/20": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "hidden": 32,
+      "learning_rate": 0.001
+    },
+    "RNN-LSTM/30": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "hidden": 32,
+      "learning_rate": 0.001
+    },
+    "RNN-LSTM/40": {
+      "batch_size": 4096,
+      "epochs": 5,
+      "hidden": 32,
+      "learning_rate": 0.001
+    },
+    "RR/10": {
+      "alpha": 1.0
+    },
+    "RR/20": {
+      "alpha": 1.0
+    },
+    "RR/30": {
+      "alpha": 1.0
+    },
+    "RR/40": {
+      "alpha": 1.0
+    },
+    "XGB/10": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "XGB/20": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "XGB/30": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    },
+    "XGB/40": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 200
+    }
+  },
+  "input_hashes": {
+    "/home/yihsun/Temperature_Prediction_A5/scripts/run_s7_extended_dataset.py": "1bc7c1fd9468a02dc885884e3347618471426c464ee50e590a9f2b1ec973501c",
+    "/home/yihsun/Temperature_Prediction_A5/scripts/run_s8_factorial_comparison.py": "dd4019dd24497a413ca42a95b97f54e8067a5b385b681573f18dd2c88cc05bc5",
+    "data/lavoisier/Lavoisier_CPU_4metrics_202609.csv": "2ac0c74632152392188cf3ef702d9637daa4ba6d68103b72bcd9b3492e6a95c1",
+    "data/lavoisier/Lavoisier_CPU_4metrics_202610.csv": "442fc9f9b724037fdbb6933205d0961ce8c9edbd1f6984b51cf9f8125df6c52a",
+    "data/lavoisier/Lavoisier_CPU_4metrics_202611.csv": "33103683f4384586e5a5408af106944b035092d01e421d18ae0cadf39c2369d7",
+    "results/hyperparameter_optimization/s6/candidate_registry.csv": "9f2d6e58ebbb8b420d596e554c465a1c2146acea15fb48a254aa88dfbb1b23c8",
+    "results/new_dataset/data_10min.csv": "a0722b83aa1c864d1fac5ce46d046473410f4f80d2ddb9f3cda1dfd2902ea121",
+    "results/s7_extended_dataset/experiment_manifest.csv": "678918f29e489bc44624f6ff3eb26b0bb8e5a0296198af2776c05de881e8e2be",
+    "results/s7_extended_dataset/prepared_s7.npz": "0d7ffa7008b6e32f4a258166c46d72bf7b95897554f489c595305c1ddeaedc79",
+    "results/s7_extended_dataset/repeated_metrics.csv": "e760c6b69ca1a7546b36bcb41c24331ae126096d6f6f5b0e42b4055a2814d3e7"
+  },
+  "new_fits": 5632,
+  "s7_reused_records": 5640,
+  "seed_policy": "Exactly the recorded S7 seed for each model/group/horizon",
+  "test": "Identical to S7; November 2026 retrospective holdout"
+}

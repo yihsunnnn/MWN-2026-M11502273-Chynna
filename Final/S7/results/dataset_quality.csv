@@ -1,0 +1,4 @@
+source_file,10min_rows,first_timestamp,last_timestamp,missing_server_temp,missing_cpu_usage,missing_power,complete_3F_rows
+data/lavoisier/Lavoisier_CPU_4metrics_202609.csv,1441,2026-09-20 19:40:00+08:00,2026-10-01 00:00:00+08:00,92,11,116,1314
+data/lavoisier/Lavoisier_CPU_4metrics_202610.csv,4464,2026-10-01 00:10:00+08:00,2026-11-01 00:00:00+08:00,83,43,80,4341
+data/lavoisier/Lavoisier_CPU_4metrics_202611.csv,4291,2026-11-01 00:10:00+08:00,2026-12-01 00:00:00+08:00,653,1341,53,2896

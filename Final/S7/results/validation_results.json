@@ -1,0 +1,17 @@
+{
+  "all_96_groups_exact": true,
+  "checkpoint_issues": [],
+  "checkpoint_json_count": 5640,
+  "checkpoint_metric_mismatches": 0,
+  "checkpoint_npz_count": 5639,
+  "checkpoint_timestamp_mismatches": 0,
+  "complete_records": 5640,
+  "duplicate_successful_keys": 0,
+  "exact_experiment_groups": 96,
+  "experiment_groups": 96,
+  "failed_records": 0,
+  "hyperparameter_issues": [],
+  "seed_issues": [],
+  "selected_hyperparameters_match": true,
+  "unique_successful_keys": 5640
+}
