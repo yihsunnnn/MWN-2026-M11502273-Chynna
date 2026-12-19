@@ -1,9 +1,8 @@
-# Report materials: S7 and S8
+# Factorial Comparison report materials
 
-This folder keeps the report and its supporting S7/S8 materials:
+This folder contains the report claim sheet and the S8 factorial-comparison materials:
 
 - `Claim Sheet.md`: report claim, metrics, and evidence summary.
-- `S7/`: extended-dataset results, figures, summary tables, and the S7 script.
-- `S8/`: factorial-comparison result tables and the S8 script.
+- `Factorial Comparison/`: S8 script and result tables.
 
-Generated checkpoint caches, temporary logs, and unrelated experiments are omitted.
+Unrelated experiments and temporary checkpoint files are omitted.
